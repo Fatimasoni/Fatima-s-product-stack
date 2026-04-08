@@ -20,7 +20,7 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+# lib/ -- removed: was blocking design-hub/lib/ (Next.js app code)
 lib64/
 parts/
 sdist/
